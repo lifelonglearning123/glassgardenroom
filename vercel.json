@@ -2,6 +2,11 @@
   "framework": "nextjs",
   "redirects": [
     {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/web/dist/(verandas|garden-rooms|carports|products|installation|finance|faq|contact)(/.*)?",
       "destination": "/$1.html",
       "permanent": true
