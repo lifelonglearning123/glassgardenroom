@@ -1408,6 +1408,12 @@ p { max-width: 65ch; }
 .mosaic .m11 { grid-column: span 4; grid-row: span 2; }
 .mosaic .m12 { grid-column: span 4; grid-row: span 2; }
 .mosaic .m13 { grid-column: span 4; grid-row: span 2; }
+.mosaic .m14 { grid-column: span 4; grid-row: span 2; }
+.mosaic .m15 { grid-column: span 4; grid-row: span 2; }
+.mosaic .m16 { grid-column: span 4; grid-row: span 2; }
+.mosaic .m17 { grid-column: span 4; grid-row: span 2; }
+.mosaic .m18 { grid-column: span 4; grid-row: span 2; }
+.mosaic .m19 { grid-column: span 4; grid-row: span 2; }
 .mosaic figcaption {
   position: absolute;
   bottom: 0.75rem; left: 0.75rem;
@@ -1434,6 +1440,12 @@ p { max-width: 65ch; }
   .mosaic .m11 { grid-column: span 3; }
   .mosaic .m12 { grid-column: span 3; }
   .mosaic .m13 { grid-column: span 6; grid-row: span 2; }
+  .mosaic .m14 { grid-column: span 3; }
+  .mosaic .m15 { grid-column: span 3; }
+  .mosaic .m16 { grid-column: span 3; }
+  .mosaic .m17 { grid-column: span 3; }
+  .mosaic .m18 { grid-column: span 3; }
+  .mosaic .m19 { grid-column: span 3; }
 }
 
 /* ---------- Stat / counter strip ---------- */
