@@ -1414,6 +1414,11 @@ p { max-width: 65ch; }
 .mosaic .m17 { grid-column: span 4; grid-row: span 2; }
 .mosaic .m18 { grid-column: span 4; grid-row: span 2; }
 .mosaic .m19 { grid-column: span 4; grid-row: span 2; }
+.mosaic .m20 { grid-column: span 8; grid-row: span 2; }
+.mosaic .m21 { grid-column: span 4; grid-row: span 2; }
+.mosaic .m22 { grid-column: span 6; grid-row: span 2; }
+.mosaic .m23 { grid-column: span 6; grid-row: span 2; }
+.mosaic .m21 img { object-position: center 42%; }
 .mosaic figcaption {
   position: absolute;
   bottom: 0.75rem; left: 0.75rem;
@@ -1446,6 +1451,10 @@ p { max-width: 65ch; }
   .mosaic .m17 { grid-column: span 3; }
   .mosaic .m18 { grid-column: span 3; }
   .mosaic .m19 { grid-column: span 3; }
+  .mosaic .m20 { grid-column: span 6; grid-row: span 2; }
+  .mosaic .m21 { grid-column: span 3; }
+  .mosaic .m22 { grid-column: span 3; }
+  .mosaic .m23 { grid-column: span 6; grid-row: span 2; }
 }
 
 /* ---------- Stat / counter strip ---------- */
